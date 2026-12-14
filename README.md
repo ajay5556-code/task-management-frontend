@@ -1,16 +1,78 @@
-# React + Vite
+# Task Management System – Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive Task Management application built using React, Vite, Tailwind CSS, and Axios.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- User Registration and Login
+- JWT Authentication
+- Protected Dashboard
+- Create, Read, Update and Delete Tasks
+- Task Status Management
+- Pagination
+- Status Filtering
+- Responsive UI
+- Secure API Communication
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- Tailwind CSS
+- Axios
+- React Router DOM
+- Lucide React
 
-## Expanding the ESLint configuration
+## Backend Integration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This frontend communicates with the Spring Boot REST API.
+
+Backend Repository: https://github.com/ajay5556-code/task-management-system-java
+
+## Installation and Setup
+
+### 1. Clone Repository
+
+```bash
+git clone https://github.com/ajay5556-code/task-management-frontend.git
+```
+
+### 2. Navigate to Project
+
+```bash
+cd task-management-frontend
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start Development Server
+
+```bash
+npm run dev
+```
+
+Frontend runs at:
+
+http://localhost:5173
+
+## API Configuration
+
+The Vite development server proxies `/api` requests to:
+
+http://localhost:8080
+
+Make sure the Spring Boot backend is running before using the application.
+
+## Authentication
+
+JWT token is stored in browser localStorage and automatically attached to protected API requests using Axios interceptors.
+
+## Author
+
+Ajay Malviya
+
+GitHub: https://github.com/ajay5556-code
